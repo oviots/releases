@@ -14,7 +14,7 @@ Browse [GitHub Releases](https://github.com/oviots/releases/releases) for releas
 Install ORB with the installer attached to its release, which checks the package SHA-256 before running `npm install -g` (Node.js 24.15 or newer within 24.x):
 
 ```sh
-curl -fsSL https://github.com/oviots/releases/releases/download/orb-v0.3.0/install.sh | sh
+curl -fsSL https://github.com/oviots/releases/releases/download/orb-v0.3.1/install.sh | sh
 ```
 
 On Windows, download `install.ps1` from the same release and run it in PowerShell.
